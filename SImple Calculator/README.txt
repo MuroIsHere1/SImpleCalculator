@@ -1,0 +1,5 @@
+-----------------------------------------------------------------------------------------------
+A simple calculator made with python. You can add, subtract, multiply and ddivide(yay).And don't get excited cuz you can't still divide by zero (wut). An error accurs when you enter something else instead of operators or numbers. To run this super duper ultra perfect calculator, you drag the python file into your desktop, right click the file and then select "open-with" section, select python and you are good to go! If it didn't work that means you don't have python installed install it and then try again. So that's the end of the README i guess.. NOW GET OU-
+-----------------------------------------------------------------------------------------------
+NOTE: this project is just a trash calculator made with python so don't take it seriously! And i made this for practicing python, so i don't know why am i even uploading this on github.
+-----------------------------------------------------------------------------------------------
